@@ -1,0 +1,323 @@
+family,n,k,method,parameters,prior_record_or_fallback,source,attempt_outcome,file,final_exact_value
+P,3,1,control,published parameter,3 known,https://arxiv.org/pdf/2203.06594,PASS 3 weights,control.csv,3
+P,3,1,negative control,swap labels 5 and 6,3 known,https://arxiv.org/pdf/2203.06594,REJECT 5 weights,corrupt.csv,3
+P,3,1,negative control,declare 4 weights,3 known,https://arxiv.org/pdf/2203.06594,REJECT 3 weights,control.csv,3
+P,3,1,pilot,seed 87 budget 1000000 nodes 81,3 known,https://arxiv.org/pdf/2203.06594,PASS 3 repeated in runs.csv,,3
+P,5,2,pilot,seed 87 budget 1000000 nodes 1000000,3 to 10 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,4
+M,6,0,pilot,seed 87 budget 1000000 nodes 212615,3 known,https://mathdb.com/pdf/2611.00060v1,PASS 3 repeated in runs.csv,,3
+M,8,0,pilot,seed 87 budget 1000000 nodes 200000,3 to 16 generic. Kang bounded search inconclusive,https://mathdb.com/pdf/2611.00060v1,discarded. Initial branch score too small for m>=20,,3
+P,10,2,pilot,seed 87 budget 1000000 nodes 200000,3 to 20 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,discarded. Initial branch score too small for m>=20,,3
+P,8,3,pilot,seed 87 budget 1000000 nodes 108387,3 to 16 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,discarded. Initial branch score too small for m>=20,,3
+M,4,0,runs.csv,seed 87 budget 5000000 found nodes=2950 trials=5,3 known,https://mathdb.com/pdf/2611.00060v1,"PASS M(4,0) V=8 E=12 ties=0 weights={16: 3, 21: 2, 22: 3}",M4_0.csv,3
+M,6,0,runs.csv,seed 87 budget 5000000 found nodes=212615 trials=23,3 known,https://mathdb.com/pdf/2611.00060v1,"PASS M(6,0) V=12 E=18 ties=0 weights={26: 5, 28: 3, 32: 4}",M6_0.csv,3
+M,8,0,runs.csv,seed 87 budget 5000000 found nodes=1246495 trials=58,3 to 16 generic. Kang bounded search inconclusive,https://mathdb.com/pdf/2611.00060v1,"PASS M(8,0) V=16 E=24 ties=0 weights={33: 5, 39: 5, 40: 6}",M8_0.csv,3
+M,10,0,runs.csv,seed 87 budget 5000000 found nodes=3264838 trials=126,3 to 20 generic. Kang bounded search inconclusive,https://mathdb.com/pdf/2611.00060v1,"PASS M(10,0) V=20 E=30 ties=0 weights={43: 6, 45: 7, 51: 7}",M10_0.csv,3
+M,12,0,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=187,3 to 24 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+M,14,0,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=173,3 to 28 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+M,16,0,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 32 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+M,18,0,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=185,3 to 36 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+M,20,0,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 40 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,3,1,runs.csv,seed 87 budget 5000000 found nodes=81 trials=2,3 known,https://arxiv.org/pdf/2203.06594,"PASS P(3,1) V=6 E=9 ties=0 weights={14: 2, 15: 2, 16: 2}",P3_1.csv,3
+P,5,1,runs.csv,seed 87 budget 5000000 found nodes=24759 trials=6,3 to 10 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(5,1) V=10 E=15 ties=0 weights={23: 4, 24: 4, 26: 2}",P5_1.csv,3
+P,5,2,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=1009,3 to 10 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,4
+P,6,1,runs.csv,seed 87 budget 5000000 found nodes=3615 trials=8,3 to 12 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(6,1) V=12 E=18 ties=0 weights={26: 3, 28: 5, 31: 4}",P6_1.csv,3
+P,6,2,runs.csv,seed 87 budget 5000000 unknown nodes=0 trials=200001,3 to 12 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,4
+P,7,1,runs.csv,seed 87 budget 5000000 found nodes=450669 trials=19,3 to 14 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(7,1) V=14 E=21 ties=0 weights={29: 4, 34: 4, 35: 6}",P7_1.csv,3
+P,7,2,runs.csv,seed 87 budget 5000000 found nodes=146074 trials=5,3 to 14 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(7,2) V=14 E=21 ties=0 weights={28: 5, 34: 5, 38: 4}",P7_2.csv,3
+P,7,3,runs.csv,seed 87 budget 5000000 found nodes=97672 trials=4,3 to 14 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(7,3) V=14 E=21 ties=0 weights={27: 5, 33: 4, 39: 5}",P7_3.csv,3
+P,8,1,runs.csv,seed 87 budget 5000000 found nodes=4887 trials=2,3 to 16 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(8,1) V=16 E=24 ties=0 weights={35: 5, 37: 5, 40: 6}",P8_1.csv,3
+P,8,2,runs.csv,seed 87 budget 5000000 found nodes=1613964 trials=57,3 to 16 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(8,2) V=16 E=24 ties=0 weights={29: 5, 40: 6, 43: 5}",P8_2.csv,3
+P,8,3,runs.csv,seed 87 budget 5000000 found nodes=2572 trials=1,3 to 16 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(8,3) V=16 E=24 ties=0 weights={28: 5, 40: 6, 44: 5}",P8_3.csv,3
+P,9,1,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=194,3 to 18 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,9,2,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 18 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,9,3,runs.csv,seed 87 budget 5000000 found nodes=97274 trials=4,3 to 18 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(9,3) V=18 E=27 ties=0 weights={37: 7, 42: 6, 49: 5}",P9_3.csv,3
+P,9,4,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=169,3 to 18 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,10,1,runs.csv,seed 87 budget 5000000 found nodes=57404 trials=3,3 to 20 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(10,1) V=20 E=30 ties=0 weights={41: 6, 46: 6, 51: 8}",P10_1.csv,3
+P,10,2,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 20 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,10,3,runs.csv,seed 87 budget 5000000 found nodes=39369 trials=3,3 to 20 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(10,3) V=20 E=30 ties=0 weights={36: 6, 45: 7, 57: 7}",P10_3.csv,3
+P,10,4,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=174,3 to 20 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,11,1,runs.csv,seed 87 budget 5000000 found nodes=2394788 trials=84,3 to 22 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(11,1) V=22 E=33 ties=0 weights={42: 7, 50: 9, 63: 6}",P11_1.csv,3
+P,11,2,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 22 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,11,3,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=168,3 to 22 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,11,4,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 22 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,11,5,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 22 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,12,1,runs.csv,seed 87 budget 5000000 found nodes=6623 trials=1,3 to 24 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(12,1) V=24 E=36 ties=0 weights={52: 8, 55: 10, 61: 6}",P12_1.csv,3
+P,12,2,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=230,3 to 24 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,12,3,runs.csv,seed 87 budget 5000000 found nodes=1511951 trials=132,3 to 24 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(12,3) V=24 E=36 ties=0 weights={49: 7, 55: 8, 61: 9}",P12_3.csv,3
+P,12,4,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=232,3 to 24 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,12,5,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=416,3 to 24 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,13,1,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=171,3 to 26 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,13,2,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 26 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,13,3,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 26 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,13,4,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 26 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,13,5,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 26 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,13,6,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 26 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,14,1,runs.csv,seed 87 budget 5000000 found nodes=1789886 trials=244,3 to 28 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(14,1) V=28 E=42 ties=0 weights={58: 10, 65: 10, 72: 8}",P14_1.csv,3
+P,14,2,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 28 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,14,3,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=645,3 to 28 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,14,4,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 28 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,14,5,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=813,3 to 28 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,14,6,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=173,3 to 28 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,15,1,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=168,3 to 30 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,15,2,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 30 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,15,3,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 30 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,15,4,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 30 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,3
+P,15,5,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 30 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,15,6,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 30 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,15,7,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 30 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,16,1,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=324,3 to 32 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,16,2,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 32 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,16,3,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=313,3 to 32 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,16,4,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 32 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,16,5,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=333,3 to 32 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,16,6,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=167,3 to 32 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,16,7,runs.csv,seed 87 budget 5000000 unknown nodes=5000000 trials=301,3 to 32 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,UNKNOWN
+P,9,2,extended.csv,seed 971 budget 250000000 found nodes=1076509 trials=38,3 to 18 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(9,2) V=18 E=27 ties=0 weights={39: 6, 40: 5, 46: 7}",P9_2.csv,3
+P,9,4,extended.csv,seed 971 budget 250000000 found nodes=6379951 trials=215,3 to 18 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(9,4) V=18 E=27 ties=0 weights={37: 5, 43: 7, 45: 6}",P9_4.csv,3
+P,10,2,extended.csv,seed 971 budget 250000000 found nodes=23208618 trials=775,3 to 20 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(10,2) V=20 E=30 ties=0 weights={36: 6, 50: 7, 52: 7}",P10_2.csv,3
+P,10,4,extended.csv,seed 971 budget 250000000 found nodes=6229903 trials=210,3 to 20 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(10,4) V=20 E=30 ties=0 weights={43: 6, 45: 7, 51: 7}",P10_4.csv,3
+P,11,2,extra.csv,seed 117 budget 120000000 found nodes=102286022 trials=3410,3 to 22 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(11,2) V=22 E=33 ties=0 weights={46: 7, 48: 7, 58: 8}",P11_2.csv,3
+P,11,3,extra.csv,seed 117 budget 120000000 found nodes=33143138 trials=1116,3 to 22 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(11,3) V=22 E=33 ties=0 weights={46: 7, 51: 8, 56: 7}",P11_3.csv,3
+P,11,4,extra.csv,seed 117 budget 120000000 found nodes=89139113 trials=2978,3 to 22 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(11,4) V=22 E=33 ties=0 weights={46: 9, 48: 7, 62: 6}",P11_4.csv,3
+P,11,5,extra.csv,seed 117 budget 120000000 found nodes=14581225 trials=487,3 to 22 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(11,5) V=22 E=33 ties=0 weights={44: 8, 47: 7, 63: 7}",P11_5.csv,3
+P,12,2,extra.csv,seed 117 budget 120000000 found nodes=78422304 trials=3761,3 to 24 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(12,2) V=24 E=36 ties=0 weights={47: 9, 59: 7, 62: 8}",P12_2.csv,3
+P,12,4,extra.csv,seed 117 budget 120000000 found nodes=15978816 trials=741,3 to 24 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(12,4) V=24 E=36 ties=0 weights={50: 7, 54: 9, 62: 8}",P12_4.csv,3
+P,12,5,extra.csv,seed 117 budget 120000000 found nodes=14157507 trials=1187,3 to 24 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS P(12,5) V=24 E=36 ties=0 weights={42: 6, 57: 9, 63: 9}",P12_5.csv,3
+M,14,0,extra.csv,seed 117 budget 120000000 found nodes=66126472 trials=2312,3 to 28 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS M(14,0) V=28 E=42 ties=0 weights={61: 11, 63: 9, 71: 8}",M14_0.csv,3
+M,16,0,extra.csv,seed 117 budget 120000000 found nodes=118801142 trials=3966,3 to 32 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,"PASS M(16,0) V=32 E=48 ties=0 weights={71: 12, 72: 10, 78: 10}",M16_0.csv,3
+P,4,1,small.cpp,4 weights nodes 26616,4 known,https://arxiv.org/pdf/2203.06594,PASS 4,small_4_4.csv,4
+P,5,2,small.cpp,4 weights nodes 7368,3 to 10 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 4,small_5_4.csv,4
+P,6,2,small.cpp,4 weights nodes 55035,3 to 12 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 4,small_6_4.csv,4
+P,5,2,pilot shuffle,seeds 0 through 99999 exact 4 target,3 to 10 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,4
+P,6,2,pilot shuffle,seeds 0 through 99999 exact 4 target,3 to 12 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,UNKNOWN,,4
+P,5,2,small.cpp,3 weights full range 7069928 nodes,3 to 10 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,no witness. See certified run,,4
+P,5,2,CaDiCaL 1.9.5,293 variables 88720 clauses,3 to 10 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,3 impossible. DRAT VERIFIED,petersen.drat,4
+P,4,1,lower bound,see proofs.md,4 known,https://arxiv.org/pdf/2203.06594,3 impossible,proofs.md,4
+P,5,2,lower bound,see proofs.md,3 to 10 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,3 impossible,proofs.md,4
+P,6,2,lower bound,see proofs.md,3 to 12 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,3 impossible,proofs.md,4
+M,12,0,odd lift,"base M(4,0) t=3",3 to 24 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M12_0_from_4_0.csv,3
+M,20,0,odd lift,"base M(4,0) t=5",3 to 40 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M20_0_from_4_0.csv,3
+M,36,0,odd lift,"base M(4,0) t=9",3 to 72 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M36_0_from_4_0.csv,3
+M,60,0,odd lift,"base M(4,0) t=15",3 to 120 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M60_0_from_4_0.csv,3
+M,18,0,odd lift,"base M(6,0) t=3",3 to 36 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M18_0_from_6_0.csv,3
+M,30,0,odd lift,"base M(6,0) t=5",3 to 60 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M30_0_from_6_0.csv,3
+M,54,0,odd lift,"base M(6,0) t=9",3 to 108 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M54_0_from_6_0.csv,3
+M,90,0,odd lift,"base M(6,0) t=15",3 to 180 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M90_0_from_6_0.csv,3
+M,24,0,odd lift,"base M(8,0) t=3",3 to 48 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M24_0_from_8_0.csv,3
+M,40,0,odd lift,"base M(8,0) t=5",3 to 80 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M40_0_from_8_0.csv,3
+M,72,0,odd lift,"base M(8,0) t=9",3 to 144 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M72_0_from_8_0.csv,3
+M,120,0,odd lift,"base M(8,0) t=15",3 to 240 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M120_0_from_8_0.csv,3
+M,30,0,odd lift,"base M(10,0) t=3",3 to 60 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M30_0_from_10_0.csv,3
+M,50,0,odd lift,"base M(10,0) t=5",3 to 100 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M50_0_from_10_0.csv,3
+M,90,0,odd lift,"base M(10,0) t=9",3 to 180 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M90_0_from_10_0.csv,3
+M,150,0,odd lift,"base M(10,0) t=15",3 to 300 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M150_0_from_10_0.csv,3
+M,42,0,odd lift,"base M(14,0) t=3",3 to 84 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M42_0_from_14_0.csv,3
+M,70,0,odd lift,"base M(14,0) t=5",3 to 140 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M70_0_from_14_0.csv,3
+M,126,0,odd lift,"base M(14,0) t=9",3 to 252 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M126_0_from_14_0.csv,3
+M,210,0,odd lift,"base M(14,0) t=15",3 to 420 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M210_0_from_14_0.csv,3
+M,48,0,odd lift,"base M(16,0) t=3",3 to 96 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M48_0_from_16_0.csv,3
+M,80,0,odd lift,"base M(16,0) t=5",3 to 160 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M80_0_from_16_0.csv,3
+M,144,0,odd lift,"base M(16,0) t=9",3 to 288 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M144_0_from_16_0.csv,3
+M,240,0,odd lift,"base M(16,0) t=15",3 to 480 generic. Conjectured 4. No per-instance record found,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_M240_0_from_16_0.csv,3
+P,30,1,odd lift,"base P(10,1) t=3",3 to 60 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P30_1_from_10_1.csv,3
+P,30,11,odd lift,"base P(10,1) t=3",3 to 60 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P30_11_from_10_1.csv,3
+P,50,1,odd lift,"base P(10,1) t=5",3 to 100 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P50_1_from_10_1.csv,3
+P,70,1,odd lift,"base P(10,1) t=7",3 to 140 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P70_1_from_10_1.csv,3
+P,70,29,odd lift,"base P(10,1) t=7",3 to 140 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P70_29_from_10_1.csv,3
+P,90,1,odd lift,"base P(10,1) t=9",3 to 180 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P90_1_from_10_1.csv,3
+P,90,19,odd lift,"base P(10,1) t=9",3 to 180 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P90_19_from_10_1.csv,3
+P,150,1,odd lift,"base P(10,1) t=15",3 to 300 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P150_1_from_10_1.csv,3
+P,30,2,odd lift,"base P(10,2) t=3",3 to 60 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P30_2_from_10_2.csv,3
+P,30,8,odd lift,"base P(10,2) t=3",3 to 60 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P30_8_from_10_2.csv,3
+P,70,8,odd lift,"base P(10,2) t=7",3 to 140 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P70_8_from_10_2.csv,3
+P,70,22,odd lift,"base P(10,2) t=7",3 to 140 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P70_22_from_10_2.csv,3
+P,90,8,odd lift,"base P(10,2) t=9",3 to 180 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P90_8_from_10_2.csv,3
+P,90,28,odd lift,"base P(10,2) t=9",3 to 180 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P90_28_from_10_2.csv,3
+P,30,7,odd lift,"base P(10,3) t=3",3 to 60 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P30_7_from_10_3.csv,3
+P,30,13,odd lift,"base P(10,3) t=3",3 to 60 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P30_13_from_10_3.csv,3
+P,70,13,odd lift,"base P(10,3) t=7",3 to 140 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P70_13_from_10_3.csv,3
+P,70,27,odd lift,"base P(10,3) t=7",3 to 140 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P70_27_from_10_3.csv,3
+P,90,17,odd lift,"base P(10,3) t=9",3 to 180 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P90_17_from_10_3.csv,3
+P,90,37,odd lift,"base P(10,3) t=9",3 to 180 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P90_37_from_10_3.csv,3
+P,30,4,odd lift,"base P(10,4) t=3",3 to 60 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P30_4_from_10_4.csv,3
+P,30,14,odd lift,"base P(10,4) t=3",3 to 60 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P30_14_from_10_4.csv,3
+P,70,6,odd lift,"base P(10,4) t=7",3 to 140 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P70_6_from_10_4.csv,3
+P,70,34,odd lift,"base P(10,4) t=7",3 to 140 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P70_34_from_10_4.csv,3
+P,90,26,odd lift,"base P(10,4) t=9",3 to 180 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P90_26_from_10_4.csv,3
+P,90,44,odd lift,"base P(10,4) t=9",3 to 180 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P90_44_from_10_4.csv,3
+P,33,1,odd lift,"base P(11,1) t=3",3 to 66 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P33_1_from_11_1.csv,3
+P,33,10,odd lift,"base P(11,1) t=3",3 to 66 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P33_10_from_11_1.csv,3
+P,55,1,odd lift,"base P(11,1) t=5",3 to 110 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P55_1_from_11_1.csv,3
+P,55,21,odd lift,"base P(11,1) t=5",3 to 110 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P55_21_from_11_1.csv,3
+P,77,1,odd lift,"base P(11,1) t=7",3 to 154 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P77_1_from_11_1.csv,3
+P,77,34,odd lift,"base P(11,1) t=7",3 to 154 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P77_34_from_11_1.csv,3
+P,99,1,odd lift,"base P(11,1) t=9",3 to 198 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P99_1_from_11_1.csv,3
+P,99,10,odd lift,"base P(11,1) t=9",3 to 198 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P99_10_from_11_1.csv,3
+P,165,1,odd lift,"base P(11,1) t=15",3 to 330 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P165_1_from_11_1.csv,3
+P,165,76,odd lift,"base P(11,1) t=15",3 to 330 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P165_76_from_11_1.csv,3
+P,33,2,odd lift,"base P(11,2) t=3",3 to 66 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P33_2_from_11_2.csv,3
+P,33,13,odd lift,"base P(11,2) t=3",3 to 66 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P33_13_from_11_2.csv,3
+P,55,9,odd lift,"base P(11,2) t=5",3 to 110 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P55_9_from_11_2.csv,3
+P,55,24,odd lift,"base P(11,2) t=5",3 to 110 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P55_24_from_11_2.csv,3
+P,77,13,odd lift,"base P(11,2) t=7",3 to 154 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P77_13_from_11_2.csv,3
+P,77,20,odd lift,"base P(11,2) t=7",3 to 154 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P77_20_from_11_2.csv,3
+P,99,35,odd lift,"base P(11,2) t=9",3 to 198 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P99_35_from_11_2.csv,3
+P,99,46,odd lift,"base P(11,2) t=9",3 to 198 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P99_46_from_11_2.csv,3
+P,165,31,odd lift,"base P(11,2) t=15",3 to 330 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P165_31_from_11_2.csv,3
+P,165,46,odd lift,"base P(11,2) t=15",3 to 330 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P165_46_from_11_2.csv,3
+P,33,8,odd lift,"base P(11,3) t=3",3 to 66 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P33_8_from_11_3.csv,3
+P,33,14,odd lift,"base P(11,3) t=3",3 to 66 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P33_14_from_11_3.csv,3
+P,55,14,odd lift,"base P(11,3) t=5",3 to 110 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P55_14_from_11_3.csv,3
+P,55,19,odd lift,"base P(11,3) t=5",3 to 110 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P55_19_from_11_3.csv,3
+P,77,8,odd lift,"base P(11,3) t=7",3 to 154 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P77_8_from_11_3.csv,3
+P,77,36,odd lift,"base P(11,3) t=7",3 to 154 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P77_36_from_11_3.csv,3
+P,99,8,odd lift,"base P(11,3) t=9",3 to 198 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P99_8_from_11_3.csv,3
+P,99,19,odd lift,"base P(11,3) t=9",3 to 198 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P99_19_from_11_3.csv,3
+P,165,14,odd lift,"base P(11,3) t=15",3 to 330 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P165_14_from_11_3.csv,3
+P,165,74,odd lift,"base P(11,3) t=15",3 to 330 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P165_74_from_11_3.csv,3
+P,33,4,odd lift,"base P(11,4) t=3",3 to 66 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P33_4_from_11_4.csv,3
+P,33,7,odd lift,"base P(11,4) t=3",3 to 66 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P33_7_from_11_4.csv,3
+P,55,4,odd lift,"base P(11,4) t=5",3 to 110 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P55_4_from_11_4.csv,3
+P,55,26,odd lift,"base P(11,4) t=5",3 to 110 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P55_26_from_11_4.csv,3
+P,77,15,odd lift,"base P(11,4) t=7",3 to 154 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P77_15_from_11_4.csv,3
+P,77,29,odd lift,"base P(11,4) t=7",3 to 154 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P77_29_from_11_4.csv,3
+P,99,26,odd lift,"base P(11,4) t=9",3 to 198 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P99_26_from_11_4.csv,3
+P,99,37,odd lift,"base P(11,4) t=9",3 to 198 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P99_37_from_11_4.csv,3
+P,165,29,odd lift,"base P(11,4) t=15",3 to 330 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P165_29_from_11_4.csv,3
+P,165,59,odd lift,"base P(11,4) t=15",3 to 330 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P165_59_from_11_4.csv,3
+P,33,5,odd lift,"base P(11,5) t=3",3 to 66 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P33_5_from_11_5.csv,3
+P,33,16,odd lift,"base P(11,5) t=3",3 to 66 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P33_16_from_11_5.csv,3
+P,55,6,odd lift,"base P(11,5) t=5",3 to 110 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P55_6_from_11_5.csv,3
+P,55,16,odd lift,"base P(11,5) t=5",3 to 110 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P55_16_from_11_5.csv,3
+P,77,6,odd lift,"base P(11,5) t=7",3 to 154 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P77_6_from_11_5.csv,3
+P,77,27,odd lift,"base P(11,5) t=7",3 to 154 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P77_27_from_11_5.csv,3
+P,99,17,odd lift,"base P(11,5) t=9",3 to 198 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P99_17_from_11_5.csv,3
+P,99,28,odd lift,"base P(11,5) t=9",3 to 198 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P99_28_from_11_5.csv,3
+P,165,16,odd lift,"base P(11,5) t=15",3 to 330 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P165_16_from_11_5.csv,3
+P,165,61,odd lift,"base P(11,5) t=15",3 to 330 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P165_61_from_11_5.csv,3
+P,36,1,odd lift,"base P(12,1) t=3",3 to 72 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P36_1_from_12_1.csv,3
+P,60,1,odd lift,"base P(12,1) t=5",3 to 120 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P60_1_from_12_1.csv,3
+P,60,11,odd lift,"base P(12,1) t=5",3 to 120 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P60_11_from_12_1.csv,3
+P,84,1,odd lift,"base P(12,1) t=7",3 to 168 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P84_1_from_12_1.csv,3
+P,84,13,odd lift,"base P(12,1) t=7",3 to 168 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P84_13_from_12_1.csv,3
+P,108,1,odd lift,"base P(12,1) t=9",3 to 216 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P108_1_from_12_1.csv,3
+P,180,1,odd lift,"base P(12,1) t=15",3 to 360 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P180_1_from_12_1.csv,3
+P,60,14,odd lift,"base P(12,2) t=5",3 to 120 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P60_14_from_12_2.csv,3
+P,60,26,odd lift,"base P(12,2) t=5",3 to 120 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P60_26_from_12_2.csv,3
+P,84,22,odd lift,"base P(12,2) t=7",3 to 168 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P84_22_from_12_2.csv,3
+P,84,34,odd lift,"base P(12,2) t=7",3 to 168 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P84_34_from_12_2.csv,3
+P,60,9,odd lift,"base P(12,3) t=5",3 to 120 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P60_9_from_12_3.csv,3
+P,60,21,odd lift,"base P(12,3) t=5",3 to 120 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P60_21_from_12_3.csv,3
+P,84,15,odd lift,"base P(12,3) t=7",3 to 168 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P84_15_from_12_3.csv,3
+P,84,27,odd lift,"base P(12,3) t=7",3 to 168 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P84_27_from_12_3.csv,3
+P,60,4,odd lift,"base P(12,4) t=5",3 to 120 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P60_4_from_12_4.csv,3
+P,60,16,odd lift,"base P(12,4) t=5",3 to 120 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P60_16_from_12_4.csv,3
+P,84,8,odd lift,"base P(12,4) t=7",3 to 168 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P84_8_from_12_4.csv,3
+P,84,20,odd lift,"base P(12,4) t=7",3 to 168 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P84_20_from_12_4.csv,3
+P,60,19,odd lift,"base P(12,5) t=5",3 to 120 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P60_19_from_12_5.csv,3
+P,60,29,odd lift,"base P(12,5) t=5",3 to 120 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P60_29_from_12_5.csv,3
+P,84,29,odd lift,"base P(12,5) t=7",3 to 168 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P84_29_from_12_5.csv,3
+P,84,41,odd lift,"base P(12,5) t=7",3 to 168 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P84_41_from_12_5.csv,3
+P,42,1,odd lift,"base P(14,1) t=3",3 to 84 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P42_1_from_14_1.csv,3
+P,42,13,odd lift,"base P(14,1) t=3",3 to 84 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P42_13_from_14_1.csv,3
+P,70,1,odd lift,"base P(14,1) t=5",3 to 140 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P70_1_from_14_1.csv,3
+P,70,29,odd lift,"base P(14,1) t=5",3 to 140 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P70_29_from_14_1.csv,3
+P,98,1,odd lift,"base P(14,1) t=7",3 to 196 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P98_1_from_14_1.csv,3
+P,126,1,odd lift,"base P(14,1) t=9",3 to 252 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P126_1_from_14_1.csv,3
+P,126,55,odd lift,"base P(14,1) t=9",3 to 252 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P126_55_from_14_1.csv,3
+P,210,1,odd lift,"base P(14,1) t=15",3 to 420 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P210_1_from_14_1.csv,3
+P,210,29,odd lift,"base P(14,1) t=15",3 to 420 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P210_29_from_14_1.csv,3
+P,9,1,odd lift,"base P(3,1) t=3",3 to 18 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P9_1_from_3_1.csv,3
+P,15,1,odd lift,"base P(3,1) t=5",3 to 30 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P15_1_from_3_1.csv,3
+P,15,4,odd lift,"base P(3,1) t=5",3 to 30 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P15_4_from_3_1.csv,3
+P,21,1,odd lift,"base P(3,1) t=7",3 to 42 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P21_1_from_3_1.csv,3
+P,21,8,odd lift,"base P(3,1) t=7",3 to 42 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P21_8_from_3_1.csv,3
+P,27,1,odd lift,"base P(3,1) t=9",3 to 54 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P27_1_from_3_1.csv,3
+P,45,1,odd lift,"base P(3,1) t=15",3 to 90 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P45_1_from_3_1.csv,3
+P,15,1,odd lift,"base P(5,1) t=3",3 to 30 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P15_1_from_5_1.csv,3
+P,15,4,odd lift,"base P(5,1) t=3",3 to 30 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P15_4_from_5_1.csv,3
+P,25,1,odd lift,"base P(5,1) t=5",3 to 50 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P25_1_from_5_1.csv,3
+P,35,1,odd lift,"base P(5,1) t=7",3 to 70 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P35_1_from_5_1.csv,3
+P,35,6,odd lift,"base P(5,1) t=7",3 to 70 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P35_6_from_5_1.csv,3
+P,45,1,odd lift,"base P(5,1) t=9",3 to 90 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P45_1_from_5_1.csv,3
+P,45,19,odd lift,"base P(5,1) t=9",3 to 90 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P45_19_from_5_1.csv,3
+P,75,1,odd lift,"base P(5,1) t=15",3 to 150 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P75_1_from_5_1.csv,3
+P,18,1,odd lift,"base P(6,1) t=3",3 to 36 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P18_1_from_6_1.csv,3
+P,30,1,odd lift,"base P(6,1) t=5",3 to 60 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P30_1_from_6_1.csv,3
+P,30,11,odd lift,"base P(6,1) t=5",3 to 60 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P30_11_from_6_1.csv,3
+P,42,1,odd lift,"base P(6,1) t=7",3 to 84 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P42_1_from_6_1.csv,3
+P,42,13,odd lift,"base P(6,1) t=7",3 to 84 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P42_13_from_6_1.csv,3
+P,54,1,odd lift,"base P(6,1) t=9",3 to 108 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P54_1_from_6_1.csv,3
+P,90,1,odd lift,"base P(6,1) t=15",3 to 180 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P90_1_from_6_1.csv,3
+P,21,1,odd lift,"base P(7,1) t=3",3 to 42 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P21_1_from_7_1.csv,3
+P,21,8,odd lift,"base P(7,1) t=3",3 to 42 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P21_8_from_7_1.csv,3
+P,35,1,odd lift,"base P(7,1) t=5",3 to 70 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P35_1_from_7_1.csv,3
+P,35,6,odd lift,"base P(7,1) t=5",3 to 70 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P35_6_from_7_1.csv,3
+P,49,1,odd lift,"base P(7,1) t=7",3 to 98 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P49_1_from_7_1.csv,3
+P,63,1,odd lift,"base P(7,1) t=9",3 to 126 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P63_1_from_7_1.csv,3
+P,63,8,odd lift,"base P(7,1) t=9",3 to 126 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P63_8_from_7_1.csv,3
+P,105,1,odd lift,"base P(7,1) t=15",3 to 210 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P105_1_from_7_1.csv,3
+P,105,29,odd lift,"base P(7,1) t=15",3 to 210 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P105_29_from_7_1.csv,3
+P,21,2,odd lift,"base P(7,2) t=3",3 to 42 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P21_2_from_7_2.csv,3
+P,21,5,odd lift,"base P(7,2) t=3",3 to 42 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P21_5_from_7_2.csv,3
+P,35,9,odd lift,"base P(7,2) t=5",3 to 70 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P35_9_from_7_2.csv,3
+P,35,16,odd lift,"base P(7,2) t=5",3 to 70 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P35_16_from_7_2.csv,3
+P,63,19,odd lift,"base P(7,2) t=9",3 to 126 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P63_19_from_7_2.csv,3
+P,63,26,odd lift,"base P(7,2) t=9",3 to 126 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P63_26_from_7_2.csv,3
+P,105,16,odd lift,"base P(7,2) t=15",3 to 210 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P105_16_from_7_2.csv,3
+P,105,44,odd lift,"base P(7,2) t=15",3 to 210 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P105_44_from_7_2.csv,3
+P,21,4,odd lift,"base P(7,3) t=3",3 to 42 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P21_4_from_7_3.csv,3
+P,21,10,odd lift,"base P(7,3) t=3",3 to 42 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P21_10_from_7_3.csv,3
+P,35,4,odd lift,"base P(7,3) t=5",3 to 70 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P35_4_from_7_3.csv,3
+P,35,11,odd lift,"base P(7,3) t=5",3 to 70 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P35_11_from_7_3.csv,3
+P,63,10,odd lift,"base P(7,3) t=9",3 to 126 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P63_10_from_7_3.csv,3
+P,63,17,odd lift,"base P(7,3) t=9",3 to 126 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P63_17_from_7_3.csv,3
+P,105,31,odd lift,"base P(7,3) t=15",3 to 210 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P105_31_from_7_3.csv,3
+P,105,46,odd lift,"base P(7,3) t=15",3 to 210 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P105_46_from_7_3.csv,3
+P,24,1,odd lift,"base P(8,1) t=3",3 to 48 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P24_1_from_8_1.csv,3
+P,24,7,odd lift,"base P(8,1) t=3",3 to 48 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P24_7_from_8_1.csv,3
+P,40,1,odd lift,"base P(8,1) t=5",3 to 80 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P40_1_from_8_1.csv,3
+P,40,9,odd lift,"base P(8,1) t=5",3 to 80 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P40_9_from_8_1.csv,3
+P,56,1,odd lift,"base P(8,1) t=7",3 to 112 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P56_1_from_8_1.csv,3
+P,56,15,odd lift,"base P(8,1) t=7",3 to 112 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P56_15_from_8_1.csv,3
+P,72,1,odd lift,"base P(8,1) t=9",3 to 144 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P72_1_from_8_1.csv,3
+P,72,17,odd lift,"base P(8,1) t=9",3 to 144 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P72_17_from_8_1.csv,3
+P,120,1,odd lift,"base P(8,1) t=15",3 to 240 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P120_1_from_8_1.csv,3
+P,120,31,odd lift,"base P(8,1) t=15",3 to 240 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P120_31_from_8_1.csv,3
+P,24,2,odd lift,"base P(8,2) t=3",3 to 48 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P24_2_from_8_2.csv,3
+P,24,10,odd lift,"base P(8,2) t=3",3 to 48 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P24_10_from_8_2.csv,3
+P,40,6,odd lift,"base P(8,2) t=5",3 to 80 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P40_6_from_8_2.csv,3
+P,40,14,odd lift,"base P(8,2) t=5",3 to 80 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P40_14_from_8_2.csv,3
+P,56,6,odd lift,"base P(8,2) t=7",3 to 112 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P56_6_from_8_2.csv,3
+P,56,22,odd lift,"base P(8,2) t=7",3 to 112 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P56_22_from_8_2.csv,3
+P,72,10,odd lift,"base P(8,2) t=9",3 to 144 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P72_10_from_8_2.csv,3
+P,72,26,odd lift,"base P(8,2) t=9",3 to 144 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P72_26_from_8_2.csv,3
+P,120,14,odd lift,"base P(8,2) t=15",3 to 240 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P120_14_from_8_2.csv,3
+P,120,46,odd lift,"base P(8,2) t=15",3 to 240 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P120_46_from_8_2.csv,3
+P,24,5,odd lift,"base P(8,3) t=3",3 to 48 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P24_5_from_8_3.csv,3
+P,24,11,odd lift,"base P(8,3) t=3",3 to 48 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P24_11_from_8_3.csv,3
+P,40,11,odd lift,"base P(8,3) t=5",3 to 80 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P40_11_from_8_3.csv,3
+P,40,19,odd lift,"base P(8,3) t=5",3 to 80 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P40_19_from_8_3.csv,3
+P,56,13,odd lift,"base P(8,3) t=7",3 to 112 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P56_13_from_8_3.csv,3
+P,56,27,odd lift,"base P(8,3) t=7",3 to 112 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P56_27_from_8_3.csv,3
+P,72,19,odd lift,"base P(8,3) t=9",3 to 144 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P72_19_from_8_3.csv,3
+P,72,35,odd lift,"base P(8,3) t=9",3 to 144 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P72_35_from_8_3.csv,3
+P,120,29,odd lift,"base P(8,3) t=15",3 to 240 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P120_29_from_8_3.csv,3
+P,120,59,odd lift,"base P(8,3) t=15",3 to 240 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P120_59_from_8_3.csv,3
+P,45,11,odd lift,"base P(9,2) t=5",3 to 90 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P45_11_from_9_2.csv,3
+P,45,16,odd lift,"base P(9,2) t=5",3 to 90 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P45_16_from_9_2.csv,3
+P,63,20,odd lift,"base P(9,2) t=7",3 to 126 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P63_20_from_9_2.csv,3
+P,63,29,odd lift,"base P(9,2) t=7",3 to 126 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P63_29_from_9_2.csv,3
+P,45,6,odd lift,"base P(9,3) t=5",3 to 90 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P45_6_from_9_3.csv,3
+P,45,21,odd lift,"base P(9,3) t=5",3 to 90 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P45_21_from_9_3.csv,3
+P,63,6,odd lift,"base P(9,3) t=7",3 to 126 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P63_6_from_9_3.csv,3
+P,63,15,odd lift,"base P(9,3) t=7",3 to 126 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P63_15_from_9_3.csv,3
+P,45,4,odd lift,"base P(9,4) t=5",3 to 90 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P45_4_from_9_4.csv,3
+P,45,14,odd lift,"base P(9,4) t=5",3 to 90 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P45_14_from_9_4.csv,3
+P,63,13,odd lift,"base P(9,4) t=7",3 to 126 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P63_13_from_9_4.csv,3
+P,63,22,odd lift,"base P(9,4) t=7",3 to 126 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,PASS 3,lift_P63_22_from_9_4.csv,3
+P,3,1,mutations.py,all 36 label swaps and 7 malformed variants,3 known,https://arxiv.org/pdf/2203.06594,all classifications matched,mutations.txt,3
+P,5,2,mutations.py,all 105 label swaps and 7 malformed variants,3 to 10 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,all classifications matched,mutations.txt,4
+P,6,2,mutations.py,all 153 label swaps and 7 malformed variants,3 to 12 generic only. No instance table located,https://mathworld.wolfram.com/LocalAntimagicChromaticNumber.html,all classifications matched,mutations.txt,4
+M,8,0,mutations.py,all 276 label swaps and 7 malformed variants,3 to 16 generic. Kang bounded search inconclusive,https://mathdb.com/pdf/2611.00060v1,all classifications matched,mutations.txt,3
+M,10,0,mutations.py,all 435 label swaps and 7 malformed variants,3 to 20 generic. Kang bounded search inconclusive,https://mathdb.com/pdf/2611.00060v1,all classifications matched,mutations.txt,3

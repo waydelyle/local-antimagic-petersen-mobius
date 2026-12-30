@@ -1,0 +1,5 @@
+family,n,k,budget,seed,search,verification
+P,9,2,250000000,971,found nodes=1076509 trials=38,"PASS P(9,2) V=18 E=27 ties=0 weights={39: 6, 40: 5, 46: 7}"
+P,9,4,250000000,971,found nodes=6379951 trials=215,"PASS P(9,4) V=18 E=27 ties=0 weights={37: 5, 43: 7, 45: 6}"
+P,10,2,250000000,971,found nodes=23208618 trials=775,"PASS P(10,2) V=20 E=30 ties=0 weights={36: 6, 50: 7, 52: 7}"
+P,10,4,250000000,971,found nodes=6229903 trials=210,"PASS P(10,4) V=20 E=30 ties=0 weights={43: 6, 45: 7, 51: 7}"

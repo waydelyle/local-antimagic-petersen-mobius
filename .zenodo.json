@@ -1,0 +1,57 @@
+{
+  "title": "Exact Local Antimagic Chromatic Numbers of Generalized Petersen Graphs P(n, k) Through n = 12, Connected Cyclic Odd Lifts, and Even Mobius Ladder Families",
+  "description": "Verified edge-only local antimagic chromatic number certificates, proofs, and SAT/DRAT unsatisfiability witnesses for generalized Petersen graphs P(n, k) and Mobius ladders M_{2n}. Settles all 30 admissible P(n, k) parameter pairs with 3 <= n <= 12 and 0 < 2k < n (28 new pairs / 24 new graphs up to isomorphism alongside the previously known P(3, 1) = 3 and P(4, 1) = 4), including DRAT-certified P(5, 2) = 4 (Petersen) and elementary P(6, 2) = 4 (Durer). Extends the odd-multiplicity block-replacement and zero-sum offset method of Baca, Semanicova-Fenovcikova, and Wang (2021, Theorem 11) to connected cyclic covers, proving chi_la = 3 for infinite odd-lift families of prisms P(n, 1) (bases n in {3, 5, 6, 7, 8, 9, 10, 11, 12, 14}; first open cases P(13, 1) and P(16, 1)), general P(n, k) congruence covers, and even-half-order Mobius ladders M_{2nt} (base orders 8, 12, 16, 20, 28, 32, extending Kang's 2026 refutation of Lau, Shiu, and Ng Conjecture 3.2; first open even-half-order case M_{44} at half-order n = 22). Includes 258 verified witness CSVs, DRAT proof and checker, adversarial mutation tests, and reproducible scripts.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "keywords": [
+    "graph theory",
+    "local antimagic chromatic number",
+    "generalized Petersen graphs",
+    "Petersen graph",
+    "Durer graph",
+    "Mobius ladders",
+    "prisms",
+    "DRAT certificate",
+    "SAT verification",
+    "cyclic graph covers"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3390/math9111230",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.7151/dmgt.2177",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1805.04888",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2203.06594",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.30598/barekengvol15iss4pp651-658",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25790943",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+family,n,k,budget,seed,search,verification
+P,11,2,120000000,117,found nodes=102286022 trials=3410,"PASS P(11,2) V=22 E=33 ties=0 weights={46: 7, 48: 7, 58: 8}"
+P,11,3,120000000,117,found nodes=33143138 trials=1116,"PASS P(11,3) V=22 E=33 ties=0 weights={46: 7, 51: 8, 56: 7}"
+P,11,4,120000000,117,found nodes=89139113 trials=2978,"PASS P(11,4) V=22 E=33 ties=0 weights={46: 9, 48: 7, 62: 6}"
+P,11,5,120000000,117,found nodes=14581225 trials=487,"PASS P(11,5) V=22 E=33 ties=0 weights={44: 8, 47: 7, 63: 7}"
+P,12,2,120000000,117,found nodes=78422304 trials=3761,"PASS P(12,2) V=24 E=36 ties=0 weights={47: 9, 59: 7, 62: 8}"
+P,12,4,120000000,117,found nodes=15978816 trials=741,"PASS P(12,4) V=24 E=36 ties=0 weights={50: 7, 54: 9, 62: 8}"
+P,12,5,120000000,117,found nodes=14157507 trials=1187,"PASS P(12,5) V=24 E=36 ties=0 weights={42: 6, 57: 9, 63: 9}"
+M,14,0,120000000,117,found nodes=66126472 trials=2312,"PASS M(14,0) V=28 E=42 ties=0 weights={61: 11, 63: 9, 71: 8}"
+M,16,0,120000000,117,found nodes=118801142 trials=3966,"PASS M(16,0) V=32 E=48 ties=0 weights={71: 12, 72: 10, 78: 10}"

@@ -1,0 +1,65 @@
+family,n,k,budget,seed,search,verification
+M,4,0,5000000,87,found nodes=2950 trials=5,"PASS M(4,0) V=8 E=12 ties=0 weights={16: 3, 21: 2, 22: 3}"
+M,6,0,5000000,87,found nodes=212615 trials=23,"PASS M(6,0) V=12 E=18 ties=0 weights={26: 5, 28: 3, 32: 4}"
+M,8,0,5000000,87,found nodes=1246495 trials=58,"PASS M(8,0) V=16 E=24 ties=0 weights={33: 5, 39: 5, 40: 6}"
+M,10,0,5000000,87,found nodes=3264838 trials=126,"PASS M(10,0) V=20 E=30 ties=0 weights={43: 6, 45: 7, 51: 7}"
+M,12,0,5000000,87,unknown nodes=5000000 trials=187,UNKNOWN
+M,14,0,5000000,87,unknown nodes=5000000 trials=173,UNKNOWN
+M,16,0,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+M,18,0,5000000,87,unknown nodes=5000000 trials=185,UNKNOWN
+M,20,0,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,3,1,5000000,87,found nodes=81 trials=2,"PASS P(3,1) V=6 E=9 ties=0 weights={14: 2, 15: 2, 16: 2}"
+P,5,1,5000000,87,found nodes=24759 trials=6,"PASS P(5,1) V=10 E=15 ties=0 weights={23: 4, 24: 4, 26: 2}"
+P,5,2,5000000,87,unknown nodes=5000000 trials=1009,UNKNOWN
+P,6,1,5000000,87,found nodes=3615 trials=8,"PASS P(6,1) V=12 E=18 ties=0 weights={26: 3, 28: 5, 31: 4}"
+P,6,2,5000000,87,unknown nodes=0 trials=200001,UNKNOWN
+P,7,1,5000000,87,found nodes=450669 trials=19,"PASS P(7,1) V=14 E=21 ties=0 weights={29: 4, 34: 4, 35: 6}"
+P,7,2,5000000,87,found nodes=146074 trials=5,"PASS P(7,2) V=14 E=21 ties=0 weights={28: 5, 34: 5, 38: 4}"
+P,7,3,5000000,87,found nodes=97672 trials=4,"PASS P(7,3) V=14 E=21 ties=0 weights={27: 5, 33: 4, 39: 5}"
+P,8,1,5000000,87,found nodes=4887 trials=2,"PASS P(8,1) V=16 E=24 ties=0 weights={35: 5, 37: 5, 40: 6}"
+P,8,2,5000000,87,found nodes=1613964 trials=57,"PASS P(8,2) V=16 E=24 ties=0 weights={29: 5, 40: 6, 43: 5}"
+P,8,3,5000000,87,found nodes=2572 trials=1,"PASS P(8,3) V=16 E=24 ties=0 weights={28: 5, 40: 6, 44: 5}"
+P,9,1,5000000,87,unknown nodes=5000000 trials=194,UNKNOWN
+P,9,2,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,9,3,5000000,87,found nodes=97274 trials=4,"PASS P(9,3) V=18 E=27 ties=0 weights={37: 7, 42: 6, 49: 5}"
+P,9,4,5000000,87,unknown nodes=5000000 trials=169,UNKNOWN
+P,10,1,5000000,87,found nodes=57404 trials=3,"PASS P(10,1) V=20 E=30 ties=0 weights={41: 6, 46: 6, 51: 8}"
+P,10,2,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,10,3,5000000,87,found nodes=39369 trials=3,"PASS P(10,3) V=20 E=30 ties=0 weights={36: 6, 45: 7, 57: 7}"
+P,10,4,5000000,87,unknown nodes=5000000 trials=174,UNKNOWN
+P,11,1,5000000,87,found nodes=2394788 trials=84,"PASS P(11,1) V=22 E=33 ties=0 weights={42: 7, 50: 9, 63: 6}"
+P,11,2,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,11,3,5000000,87,unknown nodes=5000000 trials=168,UNKNOWN
+P,11,4,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,11,5,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,12,1,5000000,87,found nodes=6623 trials=1,"PASS P(12,1) V=24 E=36 ties=0 weights={52: 8, 55: 10, 61: 6}"
+P,12,2,5000000,87,unknown nodes=5000000 trials=230,UNKNOWN
+P,12,3,5000000,87,found nodes=1511951 trials=132,"PASS P(12,3) V=24 E=36 ties=0 weights={49: 7, 55: 8, 61: 9}"
+P,12,4,5000000,87,unknown nodes=5000000 trials=232,UNKNOWN
+P,12,5,5000000,87,unknown nodes=5000000 trials=416,UNKNOWN
+P,13,1,5000000,87,unknown nodes=5000000 trials=171,UNKNOWN
+P,13,2,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,13,3,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,13,4,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,13,5,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,13,6,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,14,1,5000000,87,found nodes=1789886 trials=244,"PASS P(14,1) V=28 E=42 ties=0 weights={58: 10, 65: 10, 72: 8}"
+P,14,2,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,14,3,5000000,87,unknown nodes=5000000 trials=645,UNKNOWN
+P,14,4,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,14,5,5000000,87,unknown nodes=5000000 trials=813,UNKNOWN
+P,14,6,5000000,87,unknown nodes=5000000 trials=173,UNKNOWN
+P,15,1,5000000,87,unknown nodes=5000000 trials=168,UNKNOWN
+P,15,2,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,15,3,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,15,4,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,15,5,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,15,6,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,15,7,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,16,1,5000000,87,unknown nodes=5000000 trials=324,UNKNOWN
+P,16,2,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,16,3,5000000,87,unknown nodes=5000000 trials=313,UNKNOWN
+P,16,4,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,16,5,5000000,87,unknown nodes=5000000 trials=333,UNKNOWN
+P,16,6,5000000,87,unknown nodes=5000000 trials=167,UNKNOWN
+P,16,7,5000000,87,unknown nodes=5000000 trials=301,UNKNOWN
